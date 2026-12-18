@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Jaylon Southerland’s portfolio in analytics and software development."><title>Jaylon Southerland | Portfolio</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Young+Serif&display=swap');
+<style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Sora:wght@800&family=Young+Serif&display=swap');
 :root{--paper:#f9ebcb;--ink:#30261a;--rust:#a03322;--olive:#354332;--mustard:#e1a533;--line:#7e694f;font:100%/1.6 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
 *{box-sizing:border-box}body{margin:0}a{color:var(--rust);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--olive);outline-offset:4px}.wrap{width:min(1100px,calc(100% - 44px));margin:auto}header,nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,4vw,35px)}header{border-bottom:2px solid var(--ink);padding:16px 0}header a{color:var(--ink);font-weight:700}.mark{font:1.55rem "Young Serif",Georgia,serif;text-decoration:none}.hero,article,.split{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:clamp(24px,6vw,75px)}.hero{padding:clamp(44px,7vw,90px) 0}.hero img{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;object-position:center 35%;border:2px solid var(--ink);border-radius:48% 48% 10px 10px;box-shadow:8px 8px 0 var(--mustard),15px 15px 0 var(--rust)}h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:0}h1{font-size:clamp(2.65rem,8vw,6.5rem);color:var(--rust)}h1 span{color:var(--olive)}h2{font-size:clamp(2rem,5vw,3.65rem);margin-bottom:22px}h3{font-size:clamp(1.65rem,4vw,2.6rem)}p{max-width:50ch}.label{color:var(--olive);font-weight:700;font-size:.875rem;text-transform:uppercase;letter-spacing:.09em}.button{display:inline-block;background:var(--olive);color:var(--paper);padding:9px 17px;border-radius:30px;text-decoration:none;font-weight:700}.button:hover{background:var(--rust)}.signature{margin:0 0 38px;padding:15px 20px;border-block:2px solid var(--ink);display:grid;gap:4px}.signature blockquote{margin:0;font:clamp(1.1rem,2.6vw,1.55rem)/1.4 "Young Serif",Georgia,serif;color:var(--olive)}.signature figcaption{font-size:.875rem;font-weight:700}article,.split,footer{border-top:1px solid var(--line);padding:24px 0}.art{min-height:205px;display:grid;align-items:end;padding:clamp(18px,5vw,45px);font:clamp(2rem,5vw,4rem)/.92 "Young Serif",Georgia,serif;letter-spacing:-.065em;border:2px solid var(--ink);border-radius:5px 36px 5px 5px}.band{background:var(--rust);color:var(--paper)}.draft{background:var(--mustard);color:var(--ink)}.split{align-items:baseline}.links{display:flex;flex-wrap:wrap;gap:24px}@media(max-width:730px){.wrap{width:calc(100% - 36px)}.hero,article,.split{grid-template-columns:1fr}.hero img{max-width:390px;width:calc(100% - 15px)}.art{min-height:145px}}.chapter-links{display:flex;flex-wrap:wrap;gap:10px}.chapter-links a+ a{background:var(--rust)}
 .story-chapter{scroll-margin-top:22px;padding:36px 0;border-top:2px solid var(--ink)}
@@ -18,39 +18,8 @@ body>header{position:sticky;top:0;z-index:2;background:var(--paper);padding:12px
 .projects-head{padding:24px 0 0}.projects-head p{margin-bottom:16px}
 #work :target{border-top-color:var(--rust)}
 @media(max-width:680px){.about-panel,.experience-panel,.contact-panel{grid-template-columns:1fr;gap:5px}.site-nav{max-width:190px}}.js-badge{display:grid;place-items:center;position:relative;isolation:isolate;width:42px;height:42px;overflow:hidden;border:2px solid var(--ink);border-radius:5px;background:var(--ink);color:var(--paper);font:1.3rem/1 "Young Serif",Georgia,serif;letter-spacing:-.14em;padding-right:.14em}
-.js-badge::before,.wordmark-bands{background:linear-gradient(to bottom,#c44a30 0 25%,#e88a39 25% 50%,#e8ba4e 50% 75%,#566447 75% 100%)}
+.js-badge::before{background:linear-gradient(to bottom,#c44a30 0 25%,#e88a39 25% 50%,#e8ba4e 50% 75%,#566447 75% 100%)}
 .js-badge::before{content:"";position:absolute;inset:0 0 auto;height:9px;z-index:-1}
-.retro-wordmark {
-  display:grid;
-  justify-items:start;
-  gap:clamp(8px,1.6vw,16px);
-  max-width:100%;
-  margin-block:8px 22px;
-}
-.wordmark-bands {
-  width:min(100%,25rem);
-  height:clamp(37px,5.7vw,66px);
-  border-radius:42px 8px 8px 3px;
-  background:linear-gradient(to bottom,#a93323 0 31%,#d87630 31% 55%,#e5b347 55% 78%,#526044 78% 100%);
-  box-shadow:inset 0 1px 0 #ffffff44,0 2px 0 #30261a20;
-}
-.retro-wordmark .first-name {
-  color:var(--rust);
-  font-size:clamp(3.8rem,10vw,7.6rem);
-  font-weight:400;
-  line-height:.94;
-  letter-spacing:-.055em;
-  padding-bottom:.08em;
-}
-.retro-wordmark .last-name {
-  color:var(--olive);
-  font-family:"DM Sans",system-ui,sans-serif;
-  font-size:clamp(1rem,3.1vw,2.15rem);
-  font-weight:700;
-  letter-spacing:.16em;
-  line-height:1.2;
-  text-transform:uppercase;
-}
 .story-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 28px}
 .story-index a{display:grid;align-content:start;gap:3px;border:2px solid var(--ink);border-radius:5px 23px 5px 5px;padding:14px;background:var(--olive);color:var(--paper);text-decoration:none}
 .story-index a:nth-child(2){background:var(--rust)}.story-index a:nth-child(3){background:var(--mustard);color:var(--ink)}
@@ -148,9 +117,23 @@ body>header{position:sticky;top:0;z-index:2;background:var(--paper);padding:12px
 .desk-compass span {position:absolute;inset:5px;border:1px solid #84612c;border-radius:50%;background:#f6e7c4}
 .desk-compass span::after {content:"";position:absolute;inset:7px 14px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:linear-gradient(#a03322 0 50%,#526044 50%);transform:rotate(24deg)}
 @media(max-width:740px){.desk-objects{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 5px}}
-@media(prefers-reduced-motion:reduce){.desk-object,.desk-scene:hover .desk-object{transition:none;transform:none}}.contact-panel .links a{display:inline-flex;align-items:center;gap:.45em}.contact-panel .links svg{width:1.15em;height:1.15em;flex:none}</style></head>
+@media(prefers-reduced-motion:reduce){.desk-object,.desk-scene:hover .desk-object{transition:none;transform:none}}.contact-panel .links a{display:inline-flex;align-items:center;gap:.45em}.contact-panel .links svg{width:1.15em;height:1.15em;flex:none}.corporate-wordmark{width:min(100%,27rem);margin:8px 0 22px}
+.corporate-wordmark svg{display:block;width:100%;height:auto;aspect-ratio:320/132}
+.corporate-first-name{font:800 68px Sora,Arial,sans-serif;letter-spacing:-4px}
+.corporate-last-name{font:700 17px "DM Sans",Arial,sans-serif;letter-spacing:2.8px}
+.brand-lockup .js-badge{border-color:#344534;border-radius:9px;background:#344534;color:#F7E9D0;font:800 1.02rem/1 Sora,Arial,sans-serif;letter-spacing:-.08em;padding-right:.08em;padding-bottom:5px}
+.brand-lockup .js-badge::before{inset:auto 0 0;height:8px;background:linear-gradient(to bottom,#D98237 0 22%,#DDB34C 22% 44%,#963525 44% 100%)}</style></head>
 <body><div class="laptop-screen"><header class="wrap"><a class="brand-lockup" href="#top" aria-label="Jaylon Southerland, home"><span class="js-badge" aria-hidden="true">JS</span></a><nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
-<main id="top" class="wrap"><section class="hero" aria-labelledby="headline"><div><h1 id="headline" class="retro-wordmark"><span class="wordmark-bands" aria-hidden="true"></span><span class="first-name">Jaylon</span> <span class="last-name">Southerland</span></h1><p>I turn data and technical questions into reports, dashboards, and tools people can use. At the Greensboro Chamber, I helped cut report preparation time by 20%. At SynerG, I reduced membership data inconsistencies by 43%.</p>
+<main id="top" class="wrap"><section class="hero" aria-labelledby="headline"><div><h1 id="headline" class="corporate-wordmark" aria-label="Jaylon Southerland">
+  <svg viewBox="20 14 320 132" width="320" height="132" aria-hidden="true" focusable="false">
+    <rect x="20" y="14" width="320" height="132" rx="25" fill="#344534"/>
+    <path d="M20 98h320v23a25 25 0 0 1-25 25H45a25 25 0 0 1-25-25z" fill="#963525"/>
+    <path d="M20 98h320v5H20z" fill="#D98237"/>
+    <path d="M20 103h320v5H20z" fill="#DDB34C"/>
+    <text x="180" y="79" text-anchor="middle" class="corporate-first-name" fill="#F7E9D0">Jaylon</text>
+    <text x="180" y="133" text-anchor="middle" class="corporate-last-name" fill="#F7E9D0">SOUTHERLAND</text>
+  </svg>
+</h1><p>I turn data and technical questions into reports, dashboards, and tools people can use. At the Greensboro Chamber, I helped cut report preparation time by 20%. At SynerG, I reduced membership data inconsistencies by 43%.</p>
 <div class="hero-links"><a class="button" href="#experience">View work experience</a><a href="mailto:jaylonsoutherland1@gmail.com">Email Jaylon</a><a href="https://www.linkedin.com/in/jaylonsoutherland/">LinkedIn</a></div></div><img src="jaylon-headshot.png" width="1189" height="1323" alt="Jaylon Southerland"></section>
 <nav class="story-index" aria-label="Explore the portfolio">
   <a href="#about"><strong>Meet Jaylon</strong><span>From North Carolina A&amp;T</span></a>
