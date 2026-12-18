@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Jaylon Southerland’s portfolio in analytics and software development."><title>Jaylon Southerland | Portfolio</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Young+Serif&display=swap');
+:root{--paper:#f9ebcb;--ink:#30261a;--rust:#a03322;--olive:#354332;--mustard:#e1a533;--line:#7e694f;font:100%/1.6 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:var(--rust);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--olive);outline-offset:4px}.wrap{width:min(1100px,calc(100% - 44px));margin:auto}header,nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,4vw,35px)}header{border-bottom:2px solid var(--ink);padding:16px 0}header a{color:var(--ink);font-weight:700}.mark{font:1.55rem "Young Serif",Georgia,serif;text-decoration:none}.hero,article,.split{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:clamp(24px,6vw,75px)}.hero{padding:clamp(44px,7vw,90px) 0}.hero img{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;object-position:center 35%;border:2px solid var(--ink);border-radius:48% 48% 10px 10px;box-shadow:8px 8px 0 var(--mustard),15px 15px 0 var(--rust)}h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:0}h1{font-size:clamp(2.65rem,8vw,6.5rem);color:var(--rust)}h1 span{color:var(--olive)}h2{font-size:clamp(2rem,5vw,3.65rem);margin-bottom:22px}h3{font-size:clamp(1.65rem,4vw,2.6rem)}p{max-width:50ch}.label{color:var(--olive);font-weight:700;font-size:.875rem;text-transform:uppercase;letter-spacing:.09em}.button{display:inline-block;background:var(--olive);color:var(--paper);padding:9px 17px;border-radius:30px;text-decoration:none;font-weight:700}.button:hover{background:var(--rust)}.signature{margin:0 0 38px;padding:15px 20px;border-block:2px solid var(--ink);display:grid;gap:4px}.signature blockquote{margin:0;font:clamp(1.1rem,2.6vw,1.55rem)/1.4 "Young Serif",Georgia,serif;color:var(--olive)}.signature figcaption{font-size:.875rem;font-weight:700}article,.split,footer{border-top:1px solid var(--line);padding:24px 0}.art{min-height:205px;display:grid;align-items:end;padding:clamp(18px,5vw,45px);font:clamp(2rem,5vw,4rem)/.92 "Young Serif",Georgia,serif;letter-spacing:-.065em;border:2px solid var(--ink);border-radius:5px 36px 5px 5px}.band{background:var(--rust);color:var(--paper)}.draft{background:var(--mustard);color:var(--ink)}.split{align-items:baseline}.links{display:flex;flex-wrap:wrap;gap:24px}@media(max-width:730px){.wrap{width:calc(100% - 36px)}.hero,article,.split{grid-template-columns:1fr}.hero img{max-width:390px;width:calc(100% - 15px)}.art{min-height:145px}}.chapter-links{display:flex;flex-wrap:wrap;gap:10px}.chapter-links a+ a{background:var(--rust)}
+.story-chapter{scroll-margin-top:22px;padding:36px 0;border-top:2px solid var(--ink)}
+.story-chapter article{border:0;padding:0;align-items:start}.story-chapter h2{margin-bottom:16px}
+.demo{border:2px solid var(--ink);border-radius:5px 28px 5px 5px;padding:clamp(16px,4vw,32px);background:#fff6dd;box-shadow:5px 5px 0 var(--mustard)}
+.demo h3{margin-bottom:12px}.demo p{margin:0 0 12px}.demo label{display:flex;align-items:center;gap:12px;margin:12px 0;font-weight:700}.demo select{margin-left:auto;padding:6px 8px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:4px;font:inherit}.demo output{display:block;padding-top:10px;border-top:1px solid var(--line);font-weight:700}.demo summary{cursor:pointer;color:var(--rust);font-weight:700}.demo details[open] summary{margin-bottom:12px}.signature{margin:24px 0}.score-fields{border:0;margin:0;padding:0}.score-fields legend{padding:0}.demo :focus-visible{outline:3px solid var(--olive);outline-offset:4px}html{scroll-padding-top:112px}
+body>header{position:sticky;top:0;z-index:2;background:var(--paper);padding:12px 0}
+.brand-lockup{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:"Young Serif",Georgia,serif;line-height:1}
+.brand-lockup .mark{display:grid;place-items:center;min-width:2.45rem;height:2.45rem;border:2px solid var(--rust);border-radius:50%;color:var(--rust);transform:rotate(-8deg)}
+.site-nav{flex-wrap:wrap;justify-content:flex-end;gap:4px 16px;font-size:.875rem}.site-nav a{text-decoration:none}.site-nav a:hover{text-decoration:underline}
+.about-panel,.experience-panel,.contact-panel{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(20px,5vw,64px);padding:clamp(22px,5vw,55px);border:2px solid var(--ink);margin-block:32px;border-radius:4px 38px 4px 4px}
+.about-panel{background:var(--olive);color:var(--paper)}.about-panel .label{color:#f3cd77}
+.experience-panel{background:#efd39b}.contact-panel{background:var(--rust);color:var(--paper)}.contact-panel a,.contact-panel .label{color:var(--paper)}
+.about-panel p,.experience-panel p,.contact-panel p{margin-top:0}.experience-panel dl{margin:0}.experience-panel dt{font-weight:700}.experience-panel dd{margin:4px 0 16px;max-width:55ch}
+.projects-head{padding:24px 0 0}.projects-head p{margin-bottom:16px}
+#work :target{border-top-color:var(--rust)}
+@media(max-width:680px){.about-panel,.experience-panel,.contact-panel{grid-template-columns:1fr;gap:5px}.site-nav{max-width:190px}}.js-badge{display:grid;place-items:center;position:relative;isolation:isolate;width:42px;height:42px;overflow:hidden;border:2px solid var(--ink);border-radius:5px;background:var(--ink);color:var(--paper);font:1.3rem/1 "Young Serif",Georgia,serif;letter-spacing:-.14em;padding-right:.14em}
+.js-badge::before,.wordmark-bands{background:linear-gradient(to bottom,#c44a30 0 25%,#e88a39 25% 50%,#e8ba4e 50% 75%,#566447 75% 100%)}
+.js-badge::before{content:"";position:absolute;inset:0 0 auto;height:9px;z-index:-1}
+.retro-wordmark{display:grid;justify-items:start;max-width:100%;margin-block:10px 18px}
+.wordmark-bands{width:min(100%,24rem);height:clamp(28px,5vw,52px);border-radius:40px 5px 5px 0}
+.retro-wordmark .first-name{font-size:clamp(4.1rem,12vw,9rem);font-weight:400;line-height:.84;letter-spacing:-.085em;color:var(--rust)}
+.retro-wordmark .last-name{font-family:"DM Sans",system-ui,sans-serif;font-size:clamp(1.35rem,4.4vw,3.2rem);font-weight:700;text-transform:uppercase;line-height:1.15;letter-spacing:.055em;color:var(--olive);margin-top:6px}.story-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 28px}
+.story-index a{display:grid;align-content:start;gap:3px;border:2px solid var(--ink);border-radius:5px 23px 5px 5px;padding:14px;background:var(--olive);color:var(--paper);text-decoration:none}
+.story-index a:nth-child(2){background:var(--rust)}.story-index a:nth-child(3){background:var(--mustard);color:var(--ink)}
+.story-index a:hover strong{text-decoration:underline;text-underline-offset:4px}.story-index span{font-size:.875rem}
+.work-timeline{list-style:none;margin:0;padding-inline-start:18px;border-inline-start:2px solid var(--rust)}
+.work-timeline li+li{padding-top:22px;margin-top:18px;border-top:1px solid var(--line)}
+.work-timeline h3{font-size:clamp(1.3rem,3vw,2rem);margin-bottom:8px}.work-timeline p:last-child{margin-bottom:0}
+@media(max-width:680px){.story-index{grid-template-columns:1fr;gap:8px}}.hero > div,.hero > img{animation:hero-entrance .65s ease-out both}
+.hero > img{animation-delay:.12s}
+@keyframes hero-entrance{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.quote-ticker{padding:0;background:var(--ink);color:var(--paper);border-top:3px solid var(--mustard)}
+.quote-layout{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(8px,2vw,24px)}
+.quote-label{font-size:.875rem;font-weight:700;color:var(--mustard);padding:12px 0}
+.quote-window{overflow:hidden}.quote-track{display:flex;width:max-content;animation:quote-scroll 28s linear infinite}
+.quote-track p{max-width:none;white-space:nowrap;margin:0;padding-inline-end:3rem}
+.quote-ticker[data-paused] .quote-track,.quote-ticker:hover .quote-track,.quote-ticker:focus-within .quote-track{animation-play-state:paused}
+.quote-toggle{font:inherit;font-size:.875rem;color:var(--paper);background:transparent;border:1px solid var(--paper);border-radius:4px;padding:4px 8px;cursor:pointer}
+@keyframes quote-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.hero > div,.hero > img,.quote-track{animation:none}.quote-layout{grid-template-columns:1fr;gap:0;padding-bottom:12px}.quote-track{width:auto}.quote-track p{white-space:normal;padding:0}.quote-track [aria-hidden],.quote-toggle{display:none}}.hero > img{width:min(100%,270px);height:auto;aspect-ratio:auto;justify-self:center;border-radius:16px}@media(max-width:730px){.hero > img{width:min(100%,205px);justify-self:start}}:root{--brand-stripes:linear-gradient(90deg,#a03322 0 25%,#c65e26 25% 50%,#e1a533 50% 75%,#526044 75% 100%)}
+.chapter-stamp{display:inline-grid;grid-template-columns:auto;align-items:center;gap:4px;margin-bottom:14px;font-weight:700;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase}
+
+.chapter-stamp::after{content:"";grid-column:1/-1;width:100%;height:4px;background:var(--brand-stripes);border-radius:5px}
+.story-index a{position:relative;padding-bottom:22px}
+.story-index a::after{content:"";position:absolute;inset:auto 14px 9px;height:4px;background:var(--brand-stripes);border-radius:4px}
+.projects-head{padding-top:30px}
+.story-chapter article>div:first-child .label{display:inline-block;border:1px solid currentColor;border-radius:4px;padding:3px 9px}
+.closing-note{padding:clamp(24px,5vw,54px);border:2px solid var(--ink);border-radius:4px 38px 4px 4px;background:#fff6dd;margin-block:32px}
+.closing-note p{max-width:64ch}
+
+.rating-guide{margin:12px 0}.rating-guide ul{padding-inline-start:20px}.rating-guide p{font-size:.9rem}
+.skills-panel{margin-block:32px;padding:clamp(22px,5vw,48px);border:2px solid var(--ink);border-radius:4px 38px 4px 4px;background:#efd39b}
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.skill-grid h3{font-size:1.4rem}.skill-grid ul{padding-inline-start:20px}
+@media(max-width:680px){.skill-grid{grid-template-columns:1fr;gap:8px}}.key-deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,142px),1fr));gap:12px;padding:clamp(12px,3vw,24px);background:#3b3024;border:2px solid var(--ink);border-radius:12px;margin-top:18px}
+
+.key-deck small{display:block;font:700 .75rem/1.2 ui-monospace,monospace;letter-spacing:.065em;text-transform:uppercase;margin-bottom:5px}
+
+
+
+.personal-angle{font-size:clamp(1.35rem,3vw,2rem);margin-top:22px}body{padding:clamp(12px,3vw,36px) 0 0;background:#d2b894}
+.laptop-screen{position:relative;max-width:1320px;margin-inline:auto;width:calc(100% - 36px);border:clamp(8px,1.5vw,20px) solid #3b3024;border-top-width:clamp(14px,2vw,28px);border-radius:24px 24px 9px 9px;background:var(--paper);box-shadow:0 14px 38px #30261a33}
+.laptop-screen::before{content:"";position:absolute;top:calc(clamp(14px,2vw,28px) / -1 + 4px);left:50%;width:7px;height:7px;border-radius:50%;background:#a99272;border:1px solid #201a14}
+.laptop-screen>header{position:sticky;top:0;z-index:2;background:var(--paper);padding:12px 0}
+.laptop-base{width:min(1380px,calc(100% - 14px));height:24px;margin:0 auto 22px;border:1px solid #30261a;border-radius:3px 3px 50% 50% / 3px 3px 14px 14px;background:linear-gradient(#a68d70,#78634e);box-shadow:0 12px 20px #30261a44}
+.key-deck{list-style:none;margin-bottom:0}
+.key-deck li{min-width:0;min-height:74px;padding:10px 12px;font-weight:700;line-height:1.2;color:var(--ink);background:#fff0cf;border:2px solid var(--ink);border-radius:8px;box-shadow:0 5px 0 #1d1711;overflow-wrap:anywhere}
+.key-deck li[data-tone="data"]{background:#dbe3c7}.key-deck li[data-tone="web"]{background:#f1c6a8}
+@media(max-width:620px){body{padding-top:0}.laptop-screen{width:100%;border:0;border-radius:0}.laptop-screen::before,.laptop-base{display:none}.key-deck{grid-template-columns:repeat(2,minmax(0,1fr))}}.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:16px}.hero-links>a:not(.button){font-weight:700}.quote-layout{display:block;padding-block:10px}
+.key-deck li{padding:0;min-height:0;border:0;background:none;box-shadow:none}
+.key-deck button{width:100%;height:100%;min-height:74px;padding:10px 12px;text-align:left;color:var(--ink);font:inherit;font-weight:700;line-height:1.2;border:2px solid var(--ink);border-radius:8px;box-shadow:0 5px 0 #1d1711;background:#fff0cf;cursor:pointer;overflow-wrap:anywhere}
+.key-deck button[data-tone="data"]{background:#dbe3c7}.key-deck button[data-tone="web"]{background:#f1c6a8}.key-deck button[data-tone="ai"]{background:#e3d9ee}.key-deck button[data-tone="people"]{background:#f5d4cd}
+.key-deck button:hover,.key-deck button:focus-visible,.key-deck button[aria-pressed="true"]{background:var(--mustard)}
+.key-deck button:focus-visible{outline:3px solid white;outline-offset:2px}
+.key-deck button[aria-pressed="true"]{transform:translateY(3px);box-shadow:0 2px 0 #1d1711}.desk-shelf {
+  margin: 30px 0;
+  padding: clamp(16px,3vw,28px);
+  border: 1px solid var(--line);
+  border-radius: 4px 20px 4px 4px;
+  background: radial-gradient(#30261a15 .65px,transparent .9px) 0 0/5px 5px, #f5e3be;
+  box-shadow: 3px 4px 0 #7e694f26;
+}
+.desk-heading {display:flex; align-items:baseline; flex-wrap:wrap; gap:8px 18px}
+.desk-heading h2 {font-size:clamp(1.55rem,3vw,2.1rem);margin:0}
+.desk-note {color:var(--rust);font:italic 1.05rem "Kalam","Segoe Print",cursive;transform:rotate(-3deg)}
+.desk-objects {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 5px;padding:0;margin:14px 0 0;list-style:none}
+.desk-objects li {text-align:center;font-size:.875rem;font-weight:700;line-height:1.25}
+.desk-scene {position:relative;display:grid;place-items:center;height:88px;perspective:420px}
+.desk-scene::before {content:"";position:absolute;width:68%;height:13px;bottom:10px;background:#30261a5e;border-radius:50%;filter:blur(6px)}
+.desk-object {
+  position:relative;width:70px;height:47px;border:1px solid #30261ab0;
+  transform:translateY(-3px) rotateX(var(--desk-x,10deg)) rotateY(var(--desk-y,-13deg)) rotateZ(var(--desk-z,-6deg));
+  transition:transform 220ms ease;
+  box-shadow:inset 1px 2px 1px #ffffff74,2px 5px 0 var(--object-edge,#65452c),5px 10px 10px #30261a40;
+}
+.desk-scene:hover .desk-object {transform:translateY(-8px) rotateX(var(--desk-x,10deg)) rotateY(var(--desk-y,-13deg)) rotateZ(var(--desk-z,-6deg))}
+.desk-terminal {background:linear-gradient(140deg,#e9d7ae,#bc9b69);border-radius:9px;--object-edge:#80664b}
+.desk-terminal span {position:absolute;inset:6px 7px 9px;border:3px solid #443927;border-radius:6px;background:repeating-linear-gradient(#384534 0 3px,#303b2c 3px 4px);box-shadow:inset 0 0 8px #10190c}
+.desk-terminal span::before {content:"›_";position:absolute;left:5px;top:-1px;color:#d8e69e;font:700 .9rem ui-monospace,monospace}
+.desk-terminal i {position:absolute;inset:auto 10px 3px auto;width:4px;height:2px;background:#637d45}
+.desk-chart {background:linear-gradient(140deg,#fbefd1,#d6b980);border-radius:4px;--desk-z:6deg}
+.desk-chart span {position:absolute;inset:6px 8px 7px;display:flex;align-items:end;justify-content:space-around;border-bottom:1px solid #704e34;border-left:1px solid #704e34}
+.desk-chart i {width:19%;height:35%;background:#a03322;box-shadow:2px 0 #743225}
+.desk-chart i:nth-child(2) {height:60%;background:#ad711f;box-shadow:2px 0 #755021}
+.desk-chart i:nth-child(3) {height:88%;background:#556346;box-shadow:2px 0 #354332}
+.desk-case {background:linear-gradient(145deg,#885e40,#543923);border-radius:6px;--object-edge:#3a281d;--desk-z:-5deg}
+.desk-case::before {content:"";position:absolute;width:23px;height:11px;left:calc(50% - 12px);top:-9px;border:3px solid #65432b;border-radius:5px;z-index:-1}
+.desk-case span {position:absolute;inset:2px 3px 14px;border-bottom:1px solid #d1a674;border-radius:0 0 9px 9px;background:repeating-linear-gradient(110deg,#ffffff0d 0 1px,transparent 1px 4px)}
+.desk-case span::after {content:"";position:absolute;bottom:-5px;left:calc(50% - 6px);width:12px;height:9px;border-radius:2px;background:linear-gradient(#e6c36f,#9c6c24)}
+.desk-notebook {width:47px;height:58px;background:linear-gradient(140deg,#b45b41,#883222);border-radius:2px 6px 6px 2px;--desk-z:11deg;--object-edge:#ad926c}
+.desk-notebook span {position:absolute;inset:4px auto 4px 5px;border-left:1px dashed #e9b989}
+.desk-notebook i {position:absolute;height:46px;width:5px;right:1px;top:7px;border-radius:3px;background:linear-gradient(90deg,#ab791f,#f4d185,#98611a);transform:rotate(16deg);box-shadow:2px 2px 3px #481f16}
+.desk-cassette {background:linear-gradient(145deg,#54634a,#37432e);border-radius:5px;--object-edge:#283322;--desk-z:-8deg}
+.desk-cassette span {position:absolute;inset:7px 5px 10px;border-radius:3px;background:linear-gradient(#eadaba 0 70%,#be7646 70% 82%,#a03322 82%)}
+.desk-cassette span::before {content:"";position:absolute;inset:6px 8px auto;height:10px;border-radius:10px;background:radial-gradient(circle at 7px 5px,#e8d1a7 0 3px,transparent 3px),radial-gradient(circle at calc(100% - 7px) 5px,#e8d1a7 0 3px,transparent 3px),#3b3024}
+.desk-compass {width:53px;height:53px;border-radius:50%;background:linear-gradient(135deg,#e9c776,#b6812f);--object-edge:#8c6225;--desk-z:8deg}
+.desk-compass span {position:absolute;inset:5px;border:1px solid #84612c;border-radius:50%;background:#f6e7c4}
+.desk-compass span::after {content:"";position:absolute;inset:7px 14px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:linear-gradient(#a03322 0 50%,#526044 50%);transform:rotate(24deg)}
+@media(max-width:740px){.desk-objects{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 5px}}
+@media(prefers-reduced-motion:reduce){.desk-object,.desk-scene:hover .desk-object{transition:none;transform:none}}</style></head>
+<body><div class="laptop-screen"><header class="wrap"><a class="brand-lockup" href="#top" aria-label="Jaylon Southerland, home"><span class="js-badge" aria-hidden="true">JS</span></a><nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<main id="top" class="wrap"><section class="hero" aria-labelledby="headline"><div><h1 id="headline" class="retro-wordmark"><span class="wordmark-bands" aria-hidden="true"></span><span class="first-name">Jaylon</span> <span class="last-name">Southerland</span></h1><p>I turn data and technical questions into reports, dashboards, and tools people can use. At the Greensboro Chamber, I helped cut report preparation time by 20%. At SynerG, I reduced membership data inconsistencies by 43%.</p>
+<div class="hero-links"><a class="button" href="#experience">View work experience</a><a href="mailto:jaylonsoutherland1@gmail.com">Email Jaylon</a><a href="https://www.linkedin.com/in/jaylonsoutherland/">LinkedIn</a></div></div><img src="jaylon-headshot.png" width="1189" height="1323" alt="Jaylon Southerland"></section>
+<nav class="story-index" aria-label="Explore the portfolio">
+  <a href="#about"><strong>Meet Jaylon</strong><span>From North Carolina A&amp;T</span></a>
+  <a href="#work"><strong>What I built from it</strong><span>Selected projects</span></a>
+  <a href="#what-keeps-me-building"><strong>What keeps me building</strong><span>Why I keep doing the work</span></a>
+</nav><section id="about" class="about-panel" aria-labelledby="about-title">
+  <div><span class="chapter-stamp"><span>Chapter 1</span></span><h2 id="about-title">From North Carolina A&amp;T</h2></div>
+  <div><p>I'm Jaylon Southerland. I earned my B.S. in Information Technology from North Carolina A&amp;T State University in May 2026. I'm into football, HBCU marching bands, and the conversations people have about what they just watched.</p>
+  <p>I like building tools that give those conversations something concrete to work with. Sometimes that means a band scorecard. Sometimes it means following the reasoning behind a draft grade.</p></div>
+</section><aside class="desk-shelf" aria-labelledby="desk-title">
+  <div class="desk-heading">
+    <h2 id="desk-title">On my desk</h2>
+    <span class="desk-note">A little of what I’m into</span>
+  </div>
+  <ul class="desk-objects">
+    <li><div class="desk-scene" aria-hidden="true"><div class="desk-object desk-terminal"><span></span><i></i></div></div><span>Technology</span></li>
+    <li><div class="desk-scene" aria-hidden="true"><div class="desk-object desk-chart"><span><i></i><i></i><i></i></span></div></div><span>Data analytics</span></li>
+    <li><div class="desk-scene" aria-hidden="true"><div class="desk-object desk-case"><span></span></div></div><span>Business</span></li>
+    <li><div class="desk-scene" aria-hidden="true"><div class="desk-object desk-notebook"><span></span><i></i></div></div><span>Writing</span></li>
+    <li><div class="desk-scene" aria-hidden="true"><div class="desk-object desk-cassette"><span></span></div></div><span>Music</span></li>
+    <li><div class="desk-scene" aria-hidden="true"><div class="desk-object desk-compass"><span></span></div></div><span>Personal growth</span></li>
+  </ul>
+</aside><section id="work" aria-labelledby="work-title"><div class="projects-head"><span class="chapter-stamp"><span>Chapter 2</span></span><h2 id="work-title">What I built from it</h2><p>Three projects shaped by the questions I kept asking about bands, football, and technology.</p></div>
+  <section id="stands" class="story-chapter" aria-labelledby="stands-title">
+    <article>
+      <div>
+        <p class="label">Beyond Halftime</p>
+        <h2 id="stands-title">What did you hear?</h2>
+        <p>I’ve always loved marching bands, music, and the arts. Beyond Halftime began as a side project about what makes a marching band performance memorable. I wanted to bring my technical skills into something I already cared about and give people a way to talk about the musicianship they hear in the stands and on the field.</p>
+        <p>The app brings scoring rubrics, analyst rankings, and a film room together. Try a simplified version of the scorecard and see how your choices shape the result.</p>
+        <p><a href="https://github.com/jaylonsoutherland/beyond-halftime" target="_blank" rel="noopener noreferrer" data-drum>View Beyond Halftime on GitHub</a> <small>(private repository)</small></p>
+      </div>
+      <div class="demo">
+        <h3>Try a scorecard</h3>
+        <fieldset class="score-fields" id="score-fields"><legend>Score an imagined performance from 1 to 5.</legend>
+          <label>Precision <select><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+          <label>Musicality <select><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+          <label>Energy <select><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        </fieldset>
+        <details class="rating-guide">
+  <summary>How to score a performance</summary>
+  <ul>
+    <li><strong>1 · Needs work</strong> — problems repeatedly interrupted the performance.</li>
+    <li><strong>2 · Inconsistent</strong> — good moments with frequent lapses.</li>
+    <li><strong>3 · Solid</strong> — clear fundamentals with room to improve.</li>
+    <li><strong>4 · Strong</strong> — consistent execution with clear strengths.</li>
+    <li><strong>5 · Outstanding</strong> — confident, polished, and distinctive.</li>
+  </ul>
+  <p>Only scored categories count. The rounded average uses five ranges: 1.0–1.9, 2.0–2.9, 3.0–3.9, 4.0–4.6, and 4.7–5.0.</p>
+</details><output id="score-result" aria-live="polite">Pick a score to see your average.</output>
+      </div>
+    </article>
+  </section>
+  <section id="draft-room" class="story-chapter" aria-labelledby="draft-title">
+    <article>
+      <div>
+        <p class="label">NFL Draft Report Cards</p>
+        <h2 id="draft-title">What went into the grade?</h2>
+        <p>I bring the same curiosity to football. A draft grade can start a debate, but I’m more interested in the reasoning behind it. NFL Draft Report Cards is where I explore how to make those judgments easier to follow.</p>
+        <a href="https://github.com/jaylonsoutherland/nfl-draft-report-cards" target="_blank" rel="noopener noreferrer" data-drum>View NFL Draft Report Cards</a>
+      </div>
+      <div class="demo">
+        <p class="label">Illustrative draft card</p>
+        <h3>Wide receiver · B+</h3>
+        <details>
+          <summary>Read the reasoning</summary>
+          <p>The receiver’s route running and separation make him a strong fit for an offense that needs a reliable target. The question is how much value that adds if the roster already has similar players. Fit moves the grade up. Roster overlap keeps it out of the A range.</p>
+        </details>
+      </div>
+    </article>
+  </section>
+  <section id="vigil-ai" class="story-chapter" aria-labelledby="vigil-title">
+    <article>
+      <div>
+        <p class="label">NC A&amp;T capstone · Team project</p>
+        <h2 id="vigil-title">Vigil.AI</h2>
+        <p>My team built a network traffic analyzer that uses machine learning to identify potential threats and AI to explain alerts in plain language. We presented the project at NC A&amp;T’s Explore IT Day.</p>
+      </div>
+      <div class="demo">
+        <h3>What we wanted to solve</h3>
+        <p>A security alert can tell you something happened without telling you what it means. Vigil.AI brings detection and explanation into the same view so people can make sense of an alert.</p>
+      </div>
+    </article>
+  </section>
+</section>
+<section id="experience" class="experience-panel" aria-labelledby="experience-title">
+  <div><p class="label">Work experience</p><h2 id="experience-title">Where I put it to work</h2><p><a href="https://www.linkedin.com/in/jaylonsoutherland/">Connect on LinkedIn</a></p></div>
+  <ol class="work-timeline">
+    <li><p class="label">February–May 2026</p><h3>Economic Development Intern</h3><p><strong>Greensboro Chamber of Commerce</strong></p><p>Analyzed 12+ regional datasets to support business recruitment and executive reporting. Standardized reporting workflows and cut report preparation time by 20%.</p></li>
+    <li><p class="label">June–August 2025</p><h3>Membership, Systems &amp; Experience Intern</h3><p><strong>SynerG Young Professionals</strong></p><p>Audited and cleaned 1,900+ member records in Excel, reducing data inconsistencies by 43%. Built dashboards to help leadership track membership performance.</p></li>
+      <li><p class="label">January–May 2025</p><h3>IT Help Desk Technician</h3><p><strong>North Carolina A&amp;T State University ITS</strong></p><p>Supported 800+ students, faculty, and staff with a 90%+ first-contact resolution rate. Documented solutions and helped improve account provisioning.</p></li></ol>
+</section><section class="closing-note" id="what-keeps-me-building" aria-labelledby="closing-title">
+  <span class="chapter-stamp"><span>Chapter 3</span></span>
+  <h2 id="closing-title">What keeps me building</h2>
+  <p>I love the moment when someone hears a band differently after another person points out what they caught. There is always something I missed the first time, and there is usually someone who can help me see it. That is part of why I keep coming back to music, sports, and technology.</p>
+  <h3 class="personal-angle">How I work with people</h3>
+  <p>At the NC A&amp;T help desk, I learned to listen for what someone was trying to get done before jumping into a fix. I bring that habit to research, dashboards, and software. I ask questions early, document decisions, and explain the result in language people can use.</p>
+</section><section id="skills" class="skills-panel" aria-labelledby="skills-title">
+  <p class="label">Skills</p>
+  <h2 id="skills-title">The keys I work with</h2>
+
+  <ul class="key-deck" aria-label="Skills">
+  <li><button type="button" data-tone="data" aria-pressed="false"><small>Data</small>Python</button></li>
+  <li><button type="button" data-tone="data" aria-pressed="false"><small>Data</small>SQL</button></li>
+  <li><button type="button" data-tone="data" aria-pressed="false"><small>Data</small>Excel</button></li>
+  <li><button type="button" data-tone="data" aria-pressed="false"><small>Reporting</small>Power BI</button></li>
+  <li><button type="button" data-tone="data" aria-pressed="false"><small>Reporting</small>Tableau</button></li>
+  <li><button type="button" data-tone="web" aria-pressed="false"><small>Web</small>HTML &amp; CSS</button></li>
+  <li><button type="button" data-tone="web" aria-pressed="false"><small>Web</small>JavaScript</button></li>
+  <li><button type="button" data-tone="web" aria-pressed="false"><small>Web</small>React</button></li>
+  <li><button type="button" data-tone="web" aria-pressed="false"><small>Web</small>TypeScript</button></li>
+  <li><button type="button" data-tone="web" aria-pressed="false"><small>Version control</small>Git &amp; GitHub</button></li>
+  <li><button type="button" data-tone="work" aria-pressed="false"><small>Analysis</small>Requirements gathering</button></li>
+  <li><button type="button" data-tone="work" aria-pressed="false"><small>Workflow</small>Jira &amp; Agile</button></li>
+  <li><button type="button" data-tone="work" aria-pressed="false"><small>Systems</small>IT Support</button></li>
+  <li><button type="button" data-tone="work" aria-pressed="false"><small>Certification</small>Cisco CCST</button></li>
+<li><button type="button" data-tone="ai" aria-pressed="false"><small>AI</small>Gemini API</button></li>
+<li><button type="button" data-tone="ai" aria-pressed="false"><small>Machine learning</small>Scikit-learn</button></li>
+<li><button type="button" data-tone="ai" aria-pressed="false"><small>Machine learning</small>XGBoost</button></li>
+<li><button type="button" data-tone="ai" aria-pressed="false"><small>AI-assisted development</small>Codex &amp; Claude Code</button></li>
+<li><button type="button" data-tone="people" aria-pressed="false"><small>People skills</small>Active listening</button></li>
+<li><button type="button" data-tone="people" aria-pressed="false"><small>People skills</small>Stakeholder communication</button></li>
+<li><button type="button" data-tone="people" aria-pressed="false"><small>People skills</small>Cross-functional collaboration</button></li>
+<li><button type="button" data-tone="people" aria-pressed="false"><small>People skills</small>Technical storytelling</button></li>
+</ul>
+</section><section id="contact" class="contact-panel" aria-labelledby="contact-title">
+  <div><p class="label">Contact</p><h2 id="contact-title">Get in touch</h2></div>
+  <div><p>I am looking to bring my mix of technical problem-solving, data analysis, and communication to your organization. If you need someone who can make sense of a messy problem and explain the next step clearly, I would love to talk.</p><div class="links"><a href="mailto:jaylonsoutherland1@gmail.com">Email</a><a href="https://linkedin.com/in/jaylonsoutherland">LinkedIn</a><a href="https://github.com/jaylonsoutherland" target="_blank" rel="noopener noreferrer" data-drum>GitHub</a></div></div>
+</section></main><footer class="quote-ticker"><div class="wrap quote-layout">
+  <div class="quote-window"><div class="quote-track">
+    <p>“Passion is what remains when recognition is absent and applause has faded.”</p>
+    <p aria-hidden="true">“Passion is what remains when recognition is absent and applause has faded.”</p>
+  </div></div>
+</div></footer></div><div class="laptop-base" aria-hidden="true"></div><script>
+  const fields = document.querySelector('#score-fields');
+  const result = document.querySelector('#score-result');
+
+  fields.addEventListener('change', () => {
+    const scores = [...fields.querySelectorAll('select')]
+      .filter(field => field.value !== '')
+      .map(field => Number(field.value));
+
+    if (!scores.length) {
+      result.textContent = 'Pick a score to see your average.';
+      return;
+    }
+
+    // Match the feedback tier to the rounded score visitors see.
+    const average = (scores.reduce((total, score) => total + score, 0) / scores.length).toFixed(1);
+    const bands = [
+      [4.7, 'Outstanding', 'Your scores point to a polished, distinctive performance.'],
+      [4.0, 'Strong', 'Your scores point to consistent execution with clear strengths.'],
+      [3.0, 'Solid', 'The fundamentals came through, with room to tighten the performance.'],
+      [2.0, 'Inconsistent', 'There were good moments, but the execution was uneven.'],
+      [1.0, 'Needs work', 'The areas you scored need more consistency and control.'],
+    ];
+    const [, label, explanation] = bands.find(([minimum]) => Number(average) >= minimum);
+    result.textContent = average + ' out of 5 · ' + label + '. ' + explanation + ' (' + scores.length + ' of 3 scored.)';
+  });
+  let drumAudio;
+  document.querySelectorAll('[data-drum]').forEach(link => {
+    link.addEventListener('click', async () => {
+      try {
+        drumAudio ??= new AudioContext();
+        if (drumAudio.state === 'suspended') await drumAudio.resume();
+        const start = drumAudio.currentTime;
+        const drum = drumAudio.createOscillator();
+        const volume = drumAudio.createGain();
+        drum.frequency.setValueAtTime(132, start);
+        drum.frequency.exponentialRampToValueAtTime(48, start + .18);
+        volume.gain.setValueAtTime(.001, start);
+        volume.gain.exponentialRampToValueAtTime(.12, start + .012);
+        volume.gain.exponentialRampToValueAtTime(.001, start + .32);
+        drum.connect(volume).connect(drumAudio.destination);
+        drum.start(start);
+        drum.stop(start + .33);
+      } catch {
+        // Audio support is optional. The GitHub link uses normal browser navigation.
+      }
+    });
+  });  document.querySelectorAll('.key-deck button').forEach(key => {
+    key.addEventListener('click', () => {
+      key.setAttribute('aria-pressed', String(key.getAttribute('aria-pressed') !== 'true'));
+    });
+  });  // Decorative tilt never captures clicks or blocks access to the portfolio.
+  if (matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+    document.querySelectorAll('.desk-scene').forEach(scene => {
+      scene.addEventListener('pointermove', event => {
+        const bounds = scene.getBoundingClientRect();
+        const x = (event.clientX - bounds.left) / bounds.width - .5;
+        const y = (event.clientY - bounds.top) / bounds.height - .5;
+        scene.style.setProperty('--desk-x', (8 - y * 22) + 'deg');
+        scene.style.setProperty('--desk-y', (x * 30) + 'deg');
+      });
+      scene.addEventListener('pointerleave', () => {
+        scene.style.removeProperty('--desk-x');
+        scene.style.removeProperty('--desk-y');
+      });
+    });
+  }</script></body></html>
