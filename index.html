@@ -147,7 +147,7 @@ html{scroll-padding-top:120px}
 .corporate-first-name{letter-spacing:-2.7px}.corporate-last-name{letter-spacing:2.5px}
 .hero-specialty{font-size:clamp(1.12rem,2.65vw,1.65rem);font-weight:700;color:var(--olive);margin-block:0 8px}
 .hero-links{gap:10px 14px}.secondary-button{color:var(--olive);background:transparent;border:2px solid var(--olive);padding:7px 15px}.secondary-button:hover{color:var(--paper);background:var(--olive)}
-.about-panel,.experience-panel,.contact-panel,.skills-panel,.closing-note,.credential-panel,.resume-panel{border-radius:var(--panel-radius);margin-block:var(--section-gap);padding:var(--panel-pad)}
+.about-panel,.experience-panel,.contact-panel,.skills-panel,.closing-note,.credential-panel,
 .project-facts{margin:0 0 16px}.project-facts dt{font-weight:700;color:var(--olive)}.project-facts dd{margin:0 0 8px}
 .metric{color:var(--rust);font-variant-numeric:tabular-nums}
 .skills-group{margin-top:20px}.skills-group h3,.credential-list h3{font-size:clamp(1.05rem,2.4vw,1.4rem);letter-spacing:-.025em}
@@ -155,13 +155,13 @@ html{scroll-padding-top:120px}
 .skills-panel .key-deck button{min-height:52px;padding:8px 10px;border-radius:6px;box-shadow:0 3px 0 var(--ink);overflow-wrap:normal;transition:background-color .14s,transform .14s,box-shadow .14s}
 .skills-panel .key-deck button:focus-visible{outline-color:var(--rust)}
 .skills-panel .key-deck button[aria-pressed=true]{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
-.credential-panel,.resume-panel{background:#fff6dd;border:2px solid var(--ink)}.credential-list{padding:0;list-style:none;margin:0}.credential-list p{margin:6px 0 0}
-.resume-panel{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.resume-panel h2{margin:0}
+.credential-panel,.credential-list{padding:0;list-style:none;margin:0}.credential-list p{margin:6px 0 0}
+
 .footer-quote{max-width:70ch;margin:0 auto;text-align:center}.contact-panel a:focus-visible{outline-color:var(--paper)}
 @media(max-width:720px){.laptop-screen>header{gap:10px}.site-nav{justify-content:flex-end;gap:1px 10px;font-size:.82rem}.hero h1{max-width:340px}.skills-panel .key-deck{grid-template-columns:repeat(auto-fill,minmax(min(100%,9rem),1fr))}}
 @media(prefers-reduced-motion:reduce){.skills-panel .key-deck button{transition:none}}
 </style></head>
-<body><a class="skip-link" href="#top">Skip to content</a><div class="laptop-screen"><header class="wrap"><a class="brand-lockup" href="#top" aria-label="Jaylon Southerland, home"><img class="nav-mark" src="favicon.svg" width="42" height="42" alt=""></a><nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#resume">Résumé</a><a href="#contact">Contact</a></nav></header>
+<body><a class="skip-link" href="#top">Skip to content</a><div class="laptop-screen"><header class="wrap"><a class="brand-lockup" href="#top" aria-label="Jaylon Southerland, home"><img class="nav-mark" src="favicon.svg" width="42" height="42" alt=""></a><nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav></header>
 <main id="top" class="wrap" tabindex="-1"><section class="hero" aria-labelledby="headline"><div><h1 id="headline" class="corporate-wordmark" aria-label="Jaylon Southerland">
   <svg viewBox="20 14 320 132" width="320" height="132" aria-hidden="true" focusable="false">
     <rect x="20" y="14" width="320" height="132" rx="25" fill="#344534"/>
@@ -174,7 +174,7 @@ html{scroll-padding-top:120px}
 </h1>
 <p class="hero-specialty">Business Analysis &amp; Data Analytics</p>
 <p>I clarify what teams need, make sense of the data, and build reports and tools that help people decide what to do next. I also use software development and AI to put those ideas to work.</p>
-<div class="hero-links"><a class="button" href="#work">View projects</a><a class="button secondary-button" href="#resume">Résumé</a><a href="#contact">Contact me</a></div></div><img src="jaylon-headshot.webp" width="640" height="712" alt="Jaylon Southerland"></section>
+<div class="hero-links"><a class="button" href="#work">View projects</a><a href="#contact">Contact me</a></div></div><img src="jaylon-headshot.webp" width="640" height="712" alt="Jaylon Southerland"></section>
 <nav class="story-index" aria-label="Explore the portfolio">
   <a href="#about"><strong>Meet Jaylon</strong><span>From North Carolina A&amp;T</span></a>
   <a href="#work"><strong>What I built from it</strong><span>Selected projects</span></a>
@@ -309,10 +309,6 @@ html{scroll-padding-top:120px}
 </section><section id="credentials" class="credential-panel" aria-labelledby="credentials-title">
   <h2 id="credentials-title">Certifications &amp; Credentials</h2>
   <ul class="credential-list"><li><h3>Cisco Certified Support Technician (CCST) Networking</h3><p>Cisco · Earned <time datetime="2025-05">May 2025</time></p></li></ul>
-</section>
-<section id="resume" class="resume-panel" aria-labelledby="resume-title">
-  <h2 id="resume-title">Résumé</h2>
-  <a class="button secondary-button" href="mailto:jaylonsoutherland1@gmail.com?subject=Portfolio%20r%C3%A9sum%C3%A9%20request">Request by email</a>
 </section>
 <section id="contact" class="contact-panel" aria-labelledby="contact-title">
   <div><p class="label">Contact</p><h2 id="contact-title">Get in touch</h2></div>
