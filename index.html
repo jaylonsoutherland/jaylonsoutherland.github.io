@@ -28,9 +28,11 @@ body>header{position:sticky;top:0;z-index:2;background:var(--paper);padding:12px
   margin-block:8px 22px;
 }
 .wordmark-bands {
-  width:clamp(105px,25vw,235px);
-  height:clamp(10px,1.7vw,16px);
-  border-radius:18px 3px 3px 3px;
+  width:min(100%,25rem);
+  height:clamp(37px,5.7vw,66px);
+  border-radius:42px 8px 8px 3px;
+  background:linear-gradient(to bottom,#a93323 0 31%,#d87630 31% 55%,#e5b347 55% 78%,#526044 78% 100%);
+  box-shadow:inset 0 1px 0 #ffffff44,0 2px 0 #30261a20;
 }
 .retro-wordmark .first-name {
   color:var(--rust);
